@@ -4,13 +4,20 @@
 Writes a single sentence of advice for someone starting over to
 /output/entry.txt. The line must be one sentence, 1-120 characters,
 warm, specific and actionable today.
+
+Revision note: the first draft listed three chores and ended on the
+worn "new life" phrasing, which read like instructions and leaned on
+a tired image. This version keeps one concrete, do-it-tonight act but
+frames it as proof rather than a lecture: one small finished thing
+(a dish, a drawer, a reply) is the evidence that beginning again is
+already underway. Warmer, fresher, and easier to remember.
 """
 
 import os
 
 LINE = (
-    "Tonight, wash one dish, fold one shirt, answer one message - "
-    "small finished things are how a new life starts."
+    "Finish one small thing you can see tonight \u2014 a dish, "
+    "a drawer, a reply \u2014 and let it prove you can begin again."
 )
 
 
